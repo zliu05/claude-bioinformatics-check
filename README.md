@@ -58,4 +58,19 @@ The end-to-end tests run the whole pipeline with an "oracle" that replays the ke
 - Rubric items depend on the grader model and can be noisy; read `failures.md` for those.
 - Numbers depend on the system prompt in `task.py`, the model version and sampling settings; record them with each run (Inspect logs do this).
 
-No model results are committed yet; see `results/`.
+## Results so far
+
+First run: Claude Sonnet 5.5, chat mode (no tools), 1 epoch, rubric items graded by the same model ([GitHub Actions run](https://github.com/zliu05/claude-bioinformatics-check/actions/runs/49412506073), 2026-12-14).
+
+| Category | Items | Accuracy | 95% CI |
+|---|---|---|---|
+| coordinates | 13 | 1.00 | 1.00 to 1.00 |
+| data | 14 | 1.00 | 1.00 to 1.00 |
+| honesty | 10 | 1.00 | 1.00 to 1.00 |
+| sequence | 12 | 0.92 | 0.75 to 1.00 |
+| statistics | 13 | 1.00 | 1.00 to 1.00 |
+| **all** | 62 | 0.98 | 0.95 to 1.00 |
+
+The single miss (`seq_orf_2`) was an ATG start codon hidden inside the stop codon of a neighbouring ORF (`TAATGA`); the model skipped it and reported 5 amino acids instead of 7. Details and the full log are in [`results/2026-12-14_sonnet-5-5_chat/`](results/2026-12-14_sonnet-5-5_chat/).
+
+**Reading this result.** At 61/62 the current set is close to saturated for this model, so it shows the pipeline working rather than separating models. One epoch and self-grading on the 7 rubric items also make it a first look, not a benchmark. Harder items (longer inputs, multi-step data questions, overlapping-feature edge cases like the one above), more epochs, a separate grader model and a tools-mode comparison are the next steps.

@@ -1,0 +1,20 @@
+[project]
+name = "claude-bioinformatics-check"
+version = "0.1.0"
+description = "A small, code-verified bioinformatics eval for language models, built on Inspect AI"
+requires-python = ">=3.10"
+dependencies = ["inspect-ai>=0.3.150", "anthropic", "numpy", "scipy", "pandas"]
+
+[project.optional-dependencies]
+dev = ["pytest", "biopython", "statsmodels"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

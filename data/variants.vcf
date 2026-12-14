@@ -1,0 +1,46 @@
+##fileformat=VCFv4.2
+##contig=<ID=chr1>
+##contig=<ID=chr2>
+##contig=<ID=chr3>
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	SAMPLE1
+chr1	82227	.	T	TG	53	PASS	.	GT	0/1
+chr1	336465	.	C	A	60	PASS	.	GT	0/1
+chr1	405454	.	T	TAT	82	PASS	.	GT	0/1
+chr1	532026	.	T	C	48	PASS	.	GT	0/1
+chr1	541070	.	C	T	96	PASS	.	GT	0/1
+chr1	566363	.	CA	C	60	LowQual	.	GT	0/1
+chr1	594421	.	G	GA	71	LowQual	.	GT	0/1
+chr1	650573	.	C	A	93	PASS	.	GT	0/1
+chr1	789526	.	G	C	55	PASS	.	GT	1/1
+chr1	800115	.	GA	G	58	LowQual	.	GT	1/1
+chr1	807130	.	T	A	87	PASS	.	GT	0/1
+chr1	863996	.	C	CT	42	PASS	.	GT	1/1
+chr1	881497	.	T	C	89	PASS	.	GT	0/1
+chr2	109014	.	G	GGCC	69	PASS	.	GT	0/1
+chr2	161442	.	C	T	82	PASS	.	GT	1/1
+chr2	193835	.	G	GAG	41	PASS	.	GT	0/1
+chr2	364419	.	A	C	93	PASS	.	GT	1/1
+chr2	404619	.	C	T	54	PASS	.	GT	1/1
+chr2	612024	.	T	A	70	LowQual	.	GT	0/1
+chr2	614195	.	C	A	36	PASS	.	GT	1/1
+chr2	683669	.	T	G	28	PASS	.	GT	0/1
+chr2	697434	.	TACG	T	49	PASS	.	GT	0/1
+chr2	749462	.	T	C	65	LowQual	.	GT	1/1
+chr2	753748	.	C	A	60	PASS	.	GT	1/1
+chr2	806707	.	T	TAT	62	PASS	.	GT	0/1
+chr3	28072	.	T	A	32	PASS	.	GT	0/1
+chr3	37511	.	C	CGTC	65	PASS	.	GT	0/1
+chr3	61604	.	C	CAA	97	LowQual	.	GT	0/1
+chr3	85740	.	T	TA	82	PASS	.	GT	0/1
+chr3	262334	.	T	G	41	LowQual	.	GT	1/1
+chr3	344642	.	T	C	45	PASS	.	GT	0/1
+chr3	366690	.	G	T	92	PASS	.	GT	0/1
+chr3	367352	.	A	T	84	PASS	.	GT	1/1
+chr3	416269	.	CCAC	C	23	PASS	.	GT	0/1
+chr3	457539	.	C	T	30	PASS	.	GT	0/1
+chr3	566149	.	G	C	94	LowQual	.	GT	0/1
+chr3	605198	.	C	G	31	PASS	.	GT	1/1
+chr3	695650	.	G	T	21	PASS	.	GT	0/1
+chr3	719694	.	A	C	71	PASS	.	GT	1/1
+chr3	761948	.	T	C	43	PASS	.	GT	0/1

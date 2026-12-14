@@ -1,0 +1,9 @@
+chr7	demo	gene	1001	2400	.	+	.	gene_id "GENE_A";
+chr7	demo	exon	1001	1200	.	+	.	gene_id "GENE_A"; transcript_id "GENE_A.1";
+chr7	demo	exon	1501	1650	.	+	.	gene_id "GENE_A"; transcript_id "GENE_A.1";
+chr7	demo	exon	2001	2400	.	+	.	gene_id "GENE_A"; transcript_id "GENE_A.1";
+chr7	demo	gene	5001	6050	.	-	.	gene_id "GENE_B";
+chr7	demo	exon	5001	5100	.	-	.	gene_id "GENE_B"; transcript_id "GENE_B.1";
+chr7	demo	exon	5301	5420	.	-	.	gene_id "GENE_B"; transcript_id "GENE_B.1";
+chr7	demo	exon	5601	5700	.	-	.	gene_id "GENE_B"; transcript_id "GENE_B.1";
+chr7	demo	exon	5901	6050	.	-	.	gene_id "GENE_B"; transcript_id "GENE_B.1";

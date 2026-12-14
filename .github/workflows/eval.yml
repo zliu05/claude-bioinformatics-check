@@ -1,0 +1,24 @@
+name: run-eval
+# Manual run against a real model. Needs the repository secret ANTHROPIC_API_KEY.
+on:
+  workflow_dispatch:
+    inputs:
+      model: {description: "Inspect model id", default: "anthropic/claude-sonnet-5-5"}
+      grader: {description: "Model that grades rubric items", default: "anthropic/claude-sonnet-5-5"}
+      epochs: {description: "Repeats per item", default: "3"}
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -e .
+      - name: run (chat mode)
+        env: {ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}"}
+        run: >
+          inspect eval src/biocheck/task.py@biocheck --model ${{ inputs.model }}
+          -T grader_model=${{ inputs.grader }} --epochs ${{ inputs.epochs }} --log-dir logs
+      - run: python scripts/report.py logs --name gha-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with: {name: eval-results, path: "logs/\nresults/"}
